@@ -120,6 +120,7 @@ An auditable explorer integrating public Open Targets evidence across five type 
 | [Readmission Risk Audit](https://github.com/Zinga18018/readmission-risk-audit) | Patient-separated retrospective evaluation, calibration, threshold workload and drift. |
 | [CoreGene Bayes Benchmark](https://github.com/Zinga18018/coregene-bayes-benchmark) | Bayesian uncertainty propagation and synthetic stress testing. |
 | [Backstory](https://github.com/Zinga18018/backstory) | Local-first browser extension for project evidence and interview practice. |
+| [Remote Play Input Prediction](https://github.com/Zinga18018/remote-play-input-prediction) | Active research prototype: synchronized gameplay capture, CNN/ViT controller forecasting and shadow evaluation. Real-gameplay benchmark pending. |
 | [Prompt Rewriter](https://github.com/Zinga18018/prompt-rewriter) | Windows text-rewriting utility in alpha. |
 
 [Browse all repositories →](https://github.com/Zinga18018?tab=repositories)
