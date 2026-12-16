@@ -21,6 +21,10 @@ I build machine learning systems, reliable data pipelines, and research tools. M
 | Curated discourse records | Co-authored paper accepted | False alerts in synthetic no-drift trials | Passed per Python version in Linux CI |
 | [Research](https://yogeshkuchimanchi.com/research/women-safety/) | [Dashboard](https://github.com/Zinga18018/womens-safety-discourse-dashboard) | [Benchmark](https://github.com/Zinga18018/driftlab-model-monitoring-simulator/blob/main/outputs/no_drift_10000/REPORT.md) | [CI evidence](https://github.com/Zinga18018/self-healing-pipeline/actions/runs/34855118676) |
 
+## Currently building
+
+[**FrameGate / PatchLoop**](https://github.com/Zinga18018/remote-play-input-prediction/tree/main/framegen-bench): an offline PS5 Remote Play frame-generation benchmark and a coding loop that rejects changes when they fail quality or timing checks. The starter experiment runs on CPU without a console.
+
 ## Featured work
 
 <table>
